@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        .borde {
+            border: 2px solid black;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .cambio:hover {
+            background-color: rgb(188, 71, 71);
+            color: white;
+            font-weight: bold;
+            height: 200px;
+        }
+
+        .borde2 {
+            border: 2px solid black;
+            margin-bottom: 10px;
+            text-align: center;
+            a:link {
+            color: blue;
+        } /* Enlaces no visitados */
+            a:visited {
+            color: purple;
+        } /* Enlaces visitados */
+            a:hover {
+            background: yellow;
+        } /* El usuario esta sobre el enlace */
+            a:active {
+           color: lime;
+        } /* Enlaces activos */
+
+        }
+    </style>
+  </head>
+  <body>
+    <h1>Pseudoclases</h1>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-4 borde">
+                <h2>Pseudoclase :hover</h2>
+                <a href="" class="btn btn-primary cambio">soy boton</a>
+            </div>
+            <div class="col-4 borde2">
+                <h2>Pseudoclase :active</h2>
+                <a href="" class="cambio">dale click a este enlace xd.</a>
+            </div>
+            <div class="col-4">
+                <h2>Pseudoclase</h2>
+            </div>
+            <div class="col-4">
+                <h2>Pseudoclase</h2>
+            </div>
+            <div class="col-4">
+                <h2>Pseudoclase</h2>
+            </div>
+            <div class="col-4">
+                <h2>Pseudoclase</h2>
+            </div>
+            <div class="col-4">
+                <h2>Pseudoclase</h2>
+            </div>
+            <div class="col-4">
+                <h2>Pseudoclase</h2>
+            </div>
+            <div class="col-4">
+                <h2>Pseudoclase</h2>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
